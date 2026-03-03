@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouton avec Alerte</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Démonstration d'alerte</h5>
+                        <p class="card-text">Cliquez sur le bouton ci-dessous pour afficher une alerte.</p>
+                        <button type="button" class="btn btn-primary" onclick="afficherAlerte()">
+                            Afficher l'alerte
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+        function afficherAlerte() {
+            alert("Bonjour! Ceci est une alerte.");
+        }
+    </script>
+</body>
+</html>
